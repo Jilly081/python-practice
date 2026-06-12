@@ -1,26 +1,33 @@
-# python-practice
+# Python Practice Suite for AI Code Evaluation
 
-Small Python exercises with tests — focused on clean, readable solutions and edge-case coverage.
+Public practice repo for **clean Python**, **edge-case thinking**, and **pytest** — skills used in AI code evaluation and technical assessment work.
 
-## Projects
+## Why this exists
+
+Hands-on exercises mirror common evaluation themes: correctness, efficiency, readable structure, and test coverage — without relying on closed or proprietary task data.
+
+## Modules
 
 | Module | Description |
 |--------|-------------|
-| `temperature_check` | Validate sensor readings against an inclusive range |
-| `duplicate_ids` | Detect duplicate IDs in O(n) time |
+| `temperature_check` | Inclusive range validation for sensor readings |
+| `duplicate_ids` | Duplicate detection in O(n) time with a set |
 | `merge_intervals` | Merge overlapping intervals |
-| `two_sum` | Classic two-sum with comprehensive test cases |
-| `bank_requests` | Process deposits, withdrawals, and transfers |
+| `two_sum` | Two-sum with error handling |
+| `bank_requests` | Deposits, withdrawals, transfers; invalid request index |
 
-## Setup
+## Quick start
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate   # Windows: .venv\Scripts\activate
+source .venv/bin/activate
 pip install -r requirements.txt
 pytest -v
 ```
 
+**11 tests** — all passing.
+
 ## Author
 
-[Jillian Cherry](https://github.com/Jilly081)
+**Jillian Cherry** · [GitHub @Jilly081](https://github.com/Jilly081)  
+Handshake AI Fellowship contractor · April 2026 – Present
